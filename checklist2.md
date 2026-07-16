@@ -1,0 +1,2 @@
+- [ ] Task 1: Learn Git Basics
+- [ ] Task 2: Handle a Merge Conflict
